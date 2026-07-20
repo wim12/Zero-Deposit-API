@@ -12,12 +12,12 @@ A REST API for letting agents to manage property listings, built for the Zero De
 
 ## Setup
 
-Requires Docker Desktop, runs and tested on python 3.14
+Requires Docker Desktop, runs and tested on python 3.14. Instructions are for Windows 11 Command Prompt
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/wim12/Zero-Deposit-API.git
 cd Zero-Deposit-API
-cp zeroDeposit.env.example zeroDeposit.env
+copy zeroDeposit.env.example zeroDeposit.env
 docker compose up --build
 ```
 
